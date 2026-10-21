@@ -207,6 +207,32 @@
       "image": "https://simon-schuett.com/img/cover-sinking-ship-of-lies.jpg"
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://simon-schuett.com/#video-the-world-got-older",
+      "name": "The World Got Older (Live)",
+      "description": "Simon Schütt spielt seinen Original-Song „The World Got Older“ live in den Bergen von Südtirol.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wwxXUEdMscQ/hqdefault.jpg",
+      "uploadDate": "2022-04-01",
+      "contentUrl": "https://www.youtube.com/watch?v=wwxXUEdMscQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wwxXUEdMscQ",
+      "publisher": {
+        "@id": "https://simon-schuett.com/#artist"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://simon-schuett.com/#video-were-still-friends",
+      "name": "We’re Still Friends (Live)",
+      "description": "Simon Schütt spielt seinen Original-Song „We’re Still Friends“ live im Schlosspark Schönbrunn in Wien.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qETO-qyt4fg/hqdefault.jpg",
+      "uploadDate": "2021-10-01",
+      "contentUrl": "https://www.youtube.com/watch?v=qETO-qyt4fg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/qETO-qyt4fg",
+      "publisher": {
+        "@id": "https://simon-schuett.com/#artist"
+      }
+    },
+    {
       "@type": "Service",
       "@id": "https://simon-schuett.com/#booking",
       "name": "Live-Musik buchen: Singer-Songwriter aus Wien",
@@ -225,7 +251,7 @@
       "@type": "MusicEvent",
       "@id": "https://simon-schuett.com/#event-2026-11-26",
       "name": "Simon Schütt live im Polkadot",
-      "startDate": "2026-11-26T19:30",
+      "startDate": "2026-11-26",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "performer": {
@@ -452,6 +478,15 @@ a.track:hover{background:var(--pink);color:#231F1B}
 a.track:hover span{border-color:#231F1B}
 .videos{margin-top:clamp(32px,5vw,52px)}
 .videos p{margin:14px 0 0;max-width:60ch;font-size:14px;color:var(--muted)}
+.vgrid{display:grid;gap:18px;grid-template-columns:repeat(2,1fr);margin:18px 0 0}
+@media (max-width:720px){.vgrid{grid-template-columns:1fr}}
+.vcard{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;border:none;padding:0;display:block;width:100%}
+.vcard img{display:block;width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .2s}
+.vcard:hover img,.vcard:focus-visible img{opacity:1}
+.vcard .vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vcard .vplay svg{width:64px;height:48px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.vcard .vlabel{position:absolute;left:12px;bottom:10px;color:#fff;font-weight:700;font-size:14px;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.vcard iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .bunski-more{margin-top:clamp(36px,6vw,64px)}
 .setlist{margin-top:clamp(36px,6vw,64px)}
 .setlist p{max-width:60ch;margin:0 0 18px}
@@ -611,11 +646,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
       <div class="videos" id="videos">
         <h3 class="gtitle"><span class="de">Live-Videos</span><span class="en">Live videos</span></h3>
-        <div class="btns">
-          <a class="btn alt" href="https://www.youtube.com/watch?v=wwxXUEdMscQ" target="_blank" rel="noopener">The World Got Older</a>
-          <a class="btn alt" href="https://www.youtube.com/watch?v=qETO-qyt4fg" target="_blank" rel="noopener">We’re Still Friends</a>
+        <div class="vgrid">
+          <button class="vcard" type="button" data-yt="wwxXUEdMscQ" aria-label="Video abspielen: The World Got Older">
+            <img src="https://i.ytimg.com/vi/wwxXUEdMscQ/hqdefault.jpg" alt="Video-Vorschaubild: The World Got Older" loading="lazy" decoding="async">
+            <span class="vplay" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7c-.8-2.9-2.9-5.1-5.7-5.9C55.8 0 34 0 34 0S12.2 0 7.2 1.8c-2.8.8-4.9 3-5.7 5.9C0 12.7 0 24 0 24s0 11.3 1.5 16.3c.8 2.9 2.9 5.1 5.7 5.9C12.2 48 34 48 34 48s21.8 0 26.8-1.8c2.8-.8 4.9-3 5.7-5.9C68 35.3 68 24 68 24s0-11.3-1.5-16.3z" fill="#FF0000"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+            <span class="vlabel">The World Got Older</span>
+          </button>
+          <button class="vcard" type="button" data-yt="qETO-qyt4fg" aria-label="Video abspielen: We’re Still Friends">
+            <img src="https://i.ytimg.com/vi/qETO-qyt4fg/hqdefault.jpg" alt="Video-Vorschaubild: We’re Still Friends" loading="lazy" decoding="async">
+            <span class="vplay" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7c-.8-2.9-2.9-5.1-5.7-5.9C55.8 0 34 0 34 0S12.2 0 7.2 1.8c-2.8.8-4.9 3-5.7 5.9C0 12.7 0 24 0 24s0 11.3 1.5 16.3c.8 2.9 2.9 5.1 5.7 5.9C12.2 48 34 48 34 48s21.8 0 26.8-1.8c2.8-.8 4.9-3 5.7-5.9C68 35.3 68 24 68 24s0-11.3-1.5-16.3z" fill="#FF0000"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+            <span class="vlabel">We’re Still Friends</span>
+          </button>
         </div>
-        <p><span class="de">„The World Got Older“: In den Bergen von Südtirol. „We’re Still Friends“: Im Schlosspark Schönbrunn in Wien. Die Videos öffnen sich auf YouTube.</span><span class="en">“The World Got Older”: In the mountains of South Tyrol. “We’re Still Friends”: In the Schönbrunn Palace Gardens in Vienna. The videos open on YouTube.</span></p>
+        <p><span class="de">„The World Got Older“: In den Bergen von Südtirol. „We’re Still Friends“: Im Schlosspark Schönbrunn in Wien. Beim Klick wird ein Video von YouTube (datenschutzfreundliche Variant youtube-nocookie.com) geladen.</span><span class="en">“The World Got Older”: In the mountains of South Tyrol. “We’re Still Friends”: In the Schönbrunn Palace Gardens in Vienna. Clicking loads a video from YouTube (privacy-friendly youtube-nocookie.com).</span></p>
       </div>
 
       <div class="bunski-more">
@@ -672,7 +715,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
         <h3 class="gtitle"><span class="de">Nächste Auftritte</span><span class="en">Upcoming shows</span></h3>
         <ul class="gigs upcoming" id="upcoming">
           <li><time datetime="2026-11-06">06.11.2026</time><span>Mickey Finn’s Irish Pub, Wien</span></li>
-          <li><time datetime="2026-11-26">26.11.2026, 19:30</time><span>Polkadot, Wien</span></li>
+          <li><time datetime="2026-11-26">26.11.2026</time><span>Polkadot, Wien</span></li>
           <li><time datetime="2026-12-04">04.12.2026</time><span>Mickey Finn’s Irish Pub, Wien</span></li>
         </ul>
       </div>
@@ -873,6 +916,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     });
     if(!up.children.length){ document.getElementById('upcomingWrap').hidden=true; }
   }
+
+  // Live-Videos: erst auf Klick laden (keine YouTube-Anfrage vorher), youtube-nocookie.com
+  document.querySelectorAll('.vcard[data-yt]').forEach(function(card){
+    card.addEventListener('click',function(){
+      var id=card.getAttribute('data-yt');
+      var label=card.getAttribute('aria-label')||'';
+      var iframe=document.createElement('iframe');
+      iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+      iframe.title=label;
+      iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.allowFullscreen=true;
+      card.replaceWith(iframe);
+    },{once:true});
+  });
 
   var grid=document.getElementById('grid');
   if(!grid.children.length){ document.getElementById('fotos').hidden=true; }
